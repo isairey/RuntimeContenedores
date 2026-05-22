@@ -1,197 +1,544 @@
-![containerd banner light mode](https://raw.githubusercontent.com/cncf/artwork/master/projects/containerd/horizontal/color/containerd-horizontal-color.png#gh-light-mode-only)
-![containerd banner dark mode](https://raw.githubusercontent.com/cncf/artwork/master/projects/containerd/horizontal/white/containerd-horizontal-white.png#gh-dark-mode-only)
+<div align="center">
 
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/containerd/containerd/v2)](https://pkg.go.dev/github.com/containerd/containerd/v2)
-[![Build Status](https://github.com/containerd/containerd/actions/workflows/ci.yml/badge.svg?event=merge_group)](https://github.com/containerd/containerd/actions?query=workflow%3ACI+event%3Amerge_group)
-[![Nightlies](https://github.com/containerd/containerd/workflows/Nightly/badge.svg)](https://github.com/containerd/containerd/actions?query=workflow%3ANightly)
-[![Go Report Card](https://goreportcard.com/badge/github.com/containerd/containerd/v2)](https://goreportcard.com/report/github.com/containerd/containerd/v2)
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/1271/badge)](https://bestpractices.coreinfrastructure.org/projects/1271)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/containerd/containerd/badge)](https://scorecard.dev/viewer/?uri=github.com/containerd/containerd)
-[![Check Links](https://github.com/containerd/containerd/actions/workflows/links.yml/badge.svg)](https://github.com/containerd/containerd/actions/workflows/links.yml)
+<img width="260" src="https://cdn-icons-png.flaticon.com/512/919/919853.png" />
 
-containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability. It is available as a daemon for Linux and Windows, which can manage the complete container lifecycle of its host system: image transfer and storage, container execution and supervision, low-level storage and network attachments, etc.
+# 📦 containerd
 
-containerd is a member of CNCF with ['graduated'](https://landscape.cncf.io/?selected=containerd) status.
+### Runtime de contenedores moderno, robusto y portable para infraestructura cloud-native ⚡
 
-containerd is designed to be embedded into a larger system, rather than being used directly by developers or end-users.
+<p align="center">
+  <b>containerd</b> es un runtime de contenedores open source utilizado por Kubernetes, Docker y plataformas cloud modernas para gestionar imágenes, ejecución, almacenamiento y ciclo de vida de contenedores.
+</p>
 
-![architecture](docs/historical/design/architecture.png)
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-Language-00ADD8?style=for-the-badge&logo=go&logoColor=white">
+  <img src="https://img.shields.io/badge/CNCF-Graduated-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
+  <img src="https://img.shields.io/badge/containerd-Runtime-575757?style=for-the-badge&logo=docker&logoColor=white">
+</p>
 
-## Announcements
+<p align="center">
+  <a href="#-acerca-del-proyecto">Acerca</a> •
+  <a href="#-características">Características</a> •
+  <a href="#-arquitectura">Arquitectura</a> •
+  <a href="#-tecnologías-utilizadas">Tecnologías</a> •
+  <a href="#-instalación">Instalación</a> •
+  <a href="#-vista-previa">Vista previa</a>
+</p>
 
-### Now Recruiting
+</div>
 
-We are a large inclusive OSS project that is welcoming help of any kind shape or form:
-* Documentation help is needed to make the product easier to consume and extend.
-* We need OSS community outreach/organizing help to get the word out; manage
-and create messaging and educational content; and help with social media, community forums/groups, and google groups.
-* We are actively inviting new [security advisors](https://github.com/containerd/project/blob/main/GOVERNANCE.md#security-advisors) to join the team.
-* New subprojects are being created, core and non-core that could use additional development help.
-* Each of the [containerd projects](https://github.com/containerd) has a list of issues currently being worked on or that need help resolving.
-  - If the issue has not already been assigned to someone or has not made recent progress, and you are interested, please inquire.
-  - If you are interested in starting with a smaller/beginner-level issue, look for issues with an `exp/beginner` tag, for example [containerd/containerd beginner issues.](https://github.com/containerd/containerd/issues?q=is%3Aissue+is%3Aopen+label%3Aexp%2Fbeginner)
+---
 
-## Getting Started
+# 📦 Acerca del proyecto
 
-See our documentation on [containerd.io](https://containerd.io):
-* [for ops and admins](docs/ops.md)
-* [namespaces](docs/namespaces.md)
-* [client options](docs/client-opts.md)
+**containerd** es un runtime de contenedores industrial diseñado para ofrecer simplicidad, rendimiento y portabilidad dentro de ecosistemas cloud-native.
 
-To get started contributing to containerd, see [CONTRIBUTING](CONTRIBUTING.md).
+El proyecto es utilizado como componente central en plataformas modernas como:
 
-If you are interested in trying out containerd see our example at [Getting Started](docs/getting-started.md).
+- ☸️ Kubernetes
+- 🐳 Docker
+- ☁️ Plataformas Cloud
+- 🚀 Infraestructura DevOps
+- 📦 Sistemas de orquestación
+- 🔐 Ambientes empresariales
 
-## Nightly builds
+containerd administra el ciclo completo de los contenedores:
 
-There are nightly builds available for download [here](https://github.com/containerd/containerd/actions?query=workflow%3ANightly).
-Binaries are generated from `main` branch every night for `Linux` and `Windows`.
+- 📥 Descarga de imágenes
+- 📦 Gestión de almacenamiento
+- ⚡ Ejecución de contenedores
+- 🔄 Supervisión de procesos
+- 🌐 Integración de red
+- 🧠 Manejo de snapshots
 
-Please be aware: nightly builds might have critical bugs, it's not recommended for use in production and no support provided.
+Además, es un proyecto oficial de la **Cloud Native Computing Foundation (CNCF)** con estado *Graduated*.
 
-## Kubernetes (k8s) CI Dashboard Group
+---
 
-The [k8s CI dashboard group for containerd](https://testgrid.k8s.io/containerd) contains test results regarding
-the health of kubernetes when run against main and a number of containerd release branches.
+# ✨ Características
 
-- [containerd-periodics](https://testgrid.k8s.io/containerd-periodic)
+## 📦 Gestión de contenedores
 
-## Runtime Requirements
+- 🚀 Ejecución de contenedores
+- 📥 Pull de imágenes OCI
+- ⚡ Supervisión de procesos
+- 🧠 Gestión de snapshots
+- 🔄 Lifecycle management
+- 🌐 Integración runtime
 
-Runtime requirements for containerd are very minimal. Most interactions with
-the Linux and Windows container feature sets are handled via [runc](https://github.com/opencontainers/runc) and/or
-OS-specific libraries (e.g. [hcsshim](https://github.com/Microsoft/hcsshim) for Microsoft).
-The current required version of `runc` is described in [RUNC.md](docs/RUNC.md).
+---
 
-There are specific features
-used by containerd core code and snapshotters that will require a minimum kernel
-version on Linux. With the understood caveat of distro kernel versioning, a
-reasonable starting point for Linux is a minimum 4.x kernel version.
+## ☸️ Integración Kubernetes
 
-The overlay filesystem snapshotter, used by default, uses features that were
-finalized in the 4.x kernel series. If you choose to use btrfs, there may
-be more flexibility in kernel version (minimum recommended is 3.18), but will
-require the btrfs kernel module and btrfs tools to be installed on your Linux
-distribution.
+- 🔗 Compatible con CRI
+- ⚡ Runtime oficial para Kubernetes
+- 📦 Gestión de pods
+- 🌐 Networking containers
+- 🔒 Seguridad cloud-native
+- 🚀 Escalabilidad automática
 
-To use Linux checkpoint and restore features, you will need `criu` installed on
-your system. See more details in [Checkpoint and Restore](#checkpoint-and-restore).
+---
 
-Build requirements for developers are listed in [BUILDING](BUILDING.md).
+## 🛡️ Robustez y seguridad
 
+- 🔐 Runtime aislado
+- 📦 OCI compliant
+- ⚡ Bajo consumo
+- 🧠 Arquitectura modular
+- 🚫 Gestión de fallos
+- 🔒 Seguridad empresarial
 
-## Supported Registries
+---
 
-Any registry which is compliant with the [OCI Distribution Specification](https://github.com/opencontainers/distribution-spec)
-is supported by containerd.
+## 🌐 Compatibilidad multiplataforma
 
-For configuring registries, see [registry host configuration documentation](docs/hosts.md)
+- 🐧 Linux
+- 🪟 Windows
+- ☁️ Cloud environments
+- ⚡ Bare metal
+- 🧩 Infraestructura híbrida
+- 🚀 Edge computing
 
-## Features
+---
 
-For a detailed overview of containerd's core concepts and the features it supports,
-please refer to the [FEATURES.MD](./docs/features.md) document.
+# 🏗️ Arquitectura
 
-### Releases and API Stability
+## ⚡ Arquitectura general
 
-Please see [RELEASES.md](RELEASES.md) for details on versioning and stability
-of containerd components.
-
-Downloadable 64-bit Intel/AMD binaries of all official releases are available on
-our [releases page](https://github.com/containerd/containerd/releases).
-
-For other architectures and distribution support, you will find that many
-Linux distributions package their own containerd and provide it across several
-architectures, such as [Canonical's Ubuntu packaging](https://launchpad.net/ubuntu/bionic/+package/containerd).
-
-#### Enabling command auto-completion
-
-Starting with containerd 1.4, the urfave client feature for auto-creation of bash and zsh
-autocompletion data is enabled. To use the autocomplete feature in a bash shell for example, source
-the autocomplete/ctr file in your `.bashrc`, or manually like:
-
+```text
+Kubernetes / Docker
+          ↓
+      containerd
+          ↓
+        runc
+          ↓
+ Linux Kernel / Windows Host
 ```
-$ source ./contrib/autocomplete/ctr
+
+---
+
+## 📦 Componentes principales
+
+### ⚙️ containerd Daemon
+
+Responsable de administrar:
+
+- Ciclo de vida de contenedores
+- Imágenes OCI
+- Runtime execution
+- Gestión de snapshots
+- Networking
+- Storage
+
+---
+
+### 🧠 Snapshotters
+
+Permiten gestionar sistemas de archivos de contenedores.
+
+#### Compatibles:
+
+- OverlayFS
+- Btrfs
+- Native Snapshotter
+- ZFS
+- Device Mapper
+
+---
+
+### 🚀 Runtime Layer
+
+containerd utiliza runtimes OCI como:
+
+- runc
+- Kata Containers
+- gVisor
+- Firecracker
+
+---
+
+### ☸️ CRI Plugin
+
+Plugin integrado para Kubernetes.
+
+#### Funciones:
+
+- Gestión de pods
+- Manejo de imágenes
+- Networking
+- Logs
+- Sandboxes
+
+---
+
+# 🛠️ Tecnologías utilizadas
+
+## ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,linux,docker,kubernetes" />
+</p>
+
+- Go
+- containerd Runtime
+- Kubernetes CRI
+- OCI Runtime Spec
+- Linux Containers
+- Windows Containers
+
+---
+
+## ☁️ Cloud Native
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker" />
+</p>
+
+- CNCF
+- Kubernetes
+- Docker Ecosystem
+- OCI Distribution Spec
+- Cloud Infrastructure
+
+---
+
+## 🧰 Herramientas DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,bash,vscode" />
+</p>
+
+- Git
+- GitHub Actions
+- Bash
+- VS Code
+- CI/CD Pipelines
+
+---
+
+# 📂 Estructura del proyecto
+
+```bash
+containerd/
+│
+├── api/
+├── client/
+├── cmd/
+├── contrib/
+├── core/
+├── docs/
+├── integrations/
+├── pkg/
+├── plugins/
+├── vendor/
+│
+├── BUILDING.md
+├── CONTRIBUTING.md
+├── RELEASES.md
+├── LICENSE
+└── README.md
 ```
 
-#### Distribution of `ctr` autocomplete for bash and zsh
+---
 
-For bash, copy the `contrib/autocomplete/ctr` script into
-`/etc/bash_completion.d/` and rename it to `ctr`. The `zsh_autocomplete`
-file is also available and can be used similarly for zsh users.
+# ⚡ Funcionalidades principales
 
-Provide documentation to users to `source` this file into their shell if
-you don't place the autocomplete file in a location where it is automatically
-loaded for the user's shell environment.
+## 📦 Gestión OCI
 
-### CRI
+- Pull de imágenes
+- Gestión de registros
+- OCI compliance
+- Distribución de imágenes
+- Snapshotting
 
-`cri` is a [containerd](https://containerd.io/) plugin implementation of the Kubernetes [container runtime interface (CRI)](https://github.com/kubernetes/cri-api/blob/master/pkg/apis/runtime/v1/api.proto). With it, you are able to use containerd as the container runtime for a Kubernetes cluster.
+---
 
-![cri](./docs/cri/cri.png)
+## 🚀 Runtime Management
 
-#### CRI Status
+- Ejecución de contenedores
+- Supervisión de procesos
+- Namespaces
+- Resource isolation
+- Runtime plugins
 
-`cri` is a native plugin of containerd. Since containerd 1.1, the cri plugin is built into the release binaries and enabled by default.
+---
 
-The `cri` plugin has reached GA status, representing that it is:
-* Feature complete
-* Works with Kubernetes 1.10 and above
-* Passes all [CRI validation tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/cri-validation.md).
-* Passes all [node e2e tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/e2e-node-tests.md).
-* Passes all [e2e tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-testing/e2e-tests.md).
+## ☸️ Kubernetes Runtime
 
-See results on the containerd k8s [test dashboard](https://testgrid.k8s.io/containerd)
+- CRI integrado
+- Pod lifecycle
+- Node integration
+- Container orchestration
 
-#### Validating Your `cri` Setup
-A Kubernetes incubator project, [cri-tools](https://github.com/kubernetes-sigs/cri-tools), includes programs for exercising CRI implementations. More importantly, cri-tools includes the program `critest` which is used for running [CRI Validation Testing](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/cri-validation.md).
+---
 
-#### CRI Guides
-* [Installing with Ansible and Kubeadm](contrib/ansible/README.md)
-* [For Non-Ansible Users, Performing a Custom Installation Using the Release Tarball and Kubeadm](docs/getting-started.md)
-* [CRI Plugin Testing Guide](./docs/cri/testing.md)
-* [Debugging Pods, Containers, and Images with `crictl`](./docs/cri/crictl.md)
-* [Configuring `cri` Plugins](./docs/cri/config.md)
-* [Configuring containerd](https://github.com/containerd/containerd/blob/main/docs/man/containerd-config.8.md)
+## 🔄 Snapshots & Storage
 
-### Communication
+- OverlayFS
+- Layer management
+- Copy-on-write
+- Storage optimization
+- Filesystem snapshots
 
-For async communication and long-running discussions please use issues and pull requests on the GitHub repo.
-This will be the best place to discuss design and implementation.
+---
 
-For sync communication catch us in the `#containerd` and `#containerd-dev` Slack channels on Cloud Native Computing Foundation's (CNCF) Slack - `cloud-native.slack.com`. Everyone is welcome to join and chat. [Get Invite to CNCF Slack.](https://slack.cncf.io)
+# 🔐 Seguridad
 
-Join our next community meeting hosted on Zoom. The schedule is posted on the [CNCF Calendar](https://www.cncf.io/calendar/) (search 'containerd' to filter).
+## 🛡️ Seguridad del sistema
 
-### Security audit
+- 🔒 Runtime isolation
+- 🧠 Namespaces Linux
+- ⚡ cgroups support
+- 🛡️ OCI validation
+- 🔐 Secure image handling
+- 🚫 Process isolation
 
-Security audits for the containerd project are hosted on our website. Please see the [security page at containerd.io](https://containerd.io/security/) for more information.
+---
 
-### Reporting security issues
+# 📋 Requisitos
 
-Please follow the instructions at [containerd/project](https://github.com/containerd/project/blob/main/SECURITY.md#reporting-a-vulnerability)
+## ⚙️ Requisitos mínimos
 
-## Licenses
+- Linux Kernel 4.x+
+- Go instalado
+- Docker opcional
+- Kubernetes opcional
+- runc runtime
+- Git
 
-The containerd codebase is released under the [Apache 2.0 license](LICENSE).
-The README.md file and files in the "docs" folder are licensed under the
-Creative Commons Attribution 4.0 International License. You may obtain a
-copy of the license, titled CC-BY-4.0, at http://creativecommons.org/licenses/by/4.0/.
+---
 
-## Project details
+# 🚀 Instalación
 
-**containerd** is the primary open source project within the broader containerd GitHub organization.
-However, all projects within the repo have common maintainership, governance, and contributing
-guidelines which are stored in a `project` repository commonly for all containerd projects.
+## 1️⃣ Clonar repositorio
 
-Please find all these core project documents, including the:
- * [Project governance](https://github.com/containerd/project/blob/main/GOVERNANCE.md),
- * [Maintainers](https://github.com/containerd/project/blob/main/MAINTAINERS),
- * and [Contributing guidelines](https://github.com/containerd/project/blob/main/CONTRIBUTING.md)
+```bash
+git clone https://github.com/containerd/containerd.git
+```
 
-information in our [`containerd/project`](https://github.com/containerd/project) repository.
+---
 
-## Adoption
+## 2️⃣ Entrar al proyecto
 
-Interested to see who is using containerd? Are you using containerd in a project?
-Please add yourself via pull request to our [ADOPTERS.md](./ADOPTERS.md) file.
+```bash
+cd containerd
+```
+
+---
+
+## 3️⃣ Compilar containerd
+
+```bash
+make
+```
+
+---
+
+## 4️⃣ Ejecutar daemon
+
+```bash
+sudo containerd
+```
+
+---
+
+## 5️⃣ Verificar instalación
+
+```bash
+ctr version
+```
+
+---
+
+# 💻 Comandos básicos
+
+## 📦 Descargar imágenes
+
+```bash
+ctr images pull docker.io/library/nginx:latest
+```
+
+---
+
+## 🚀 Ejecutar contenedor
+
+```bash
+ctr run -t docker.io/library/nginx:latest nginx
+```
+
+---
+
+## 📋 Listar contenedores
+
+```bash
+ctr containers list
+```
+
+---
+
+## 🧠 Ver imágenes instaladas
+
+```bash
+ctr images list
+```
+
+---
+
+# ☸️ Kubernetes y CRI
+
+## ⚡ Compatibilidad Kubernetes
+
+containerd incluye soporte completo para Kubernetes mediante el plugin:
+
+```text
+CRI (Container Runtime Interface)
+```
+
+### Funcionalidades:
+
+- Gestión de Pods
+- Pull automático de imágenes
+- Sandboxes
+- Runtime lifecycle
+- Node integration
+
+---
+
+# 📊 Características avanzadas
+
+## 🌐 OCI Compatible
+
+- OCI Image Spec
+- OCI Runtime Spec
+- OCI Distribution Spec
+- Runtime plugins
+- Portable containers
+
+---
+
+## ⚡ Alto rendimiento
+
+- Bajo consumo
+- Inicio rápido
+- Optimización de I/O
+- Snapshot eficiente
+- Runtime modular
+
+---
+
+## 🔄 Plugins y extensibilidad
+
+- Runtime plugins
+- Snapshot plugins
+- Network integrations
+- Custom runtimes
+- Storage backends
+
+---
+
+# 📸 Vista previa
+
+## 🖥️ Infraestructura containerd
+
+<div align="center">
+
+### 📦 Runtime de contenedores
+![Container Runtime](https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?q=80&w=1200)
+
+### ☸️ Kubernetes Integration
+![Kubernetes](https://images.unsplash.com/photo-1667372393086-9d4001d51cf1?q=80&w=1200)
+
+### ☁️ Cloud Native Infrastructure
+![Cloud Native](https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200)
+
+</div>
+
+---
+
+# 🧠 Objetivos del proyecto
+
+## 🎯 Cloud Native Runtime
+
+- Gestión de contenedores
+- Infraestructura cloud-native
+- Kubernetes runtime
+- OCI standards
+- Runtime modular
+- Escalabilidad empresarial
+- Sistemas distribuidos
+
+---
+
+# 🚧 Roadmap
+
+## 🔮 Próximas mejoras
+
+- ⚡ Mejor rendimiento
+- ☸️ Nuevas integraciones Kubernetes
+- 🔐 Seguridad avanzada
+- 🌐 Multi-platform support
+- 📦 Snapshot optimizations
+- 🚀 Mejoras CRI
+- 🤖 Runtime plugins modernos
+
+---
+
+# 🤝 Contribuciones
+
+Las contribuciones son bienvenidas ❤️
+
+## Cómo contribuir
+
+1. Fork del proyecto
+
+```bash
+git checkout -b feature/nueva-funcionalidad
+```
+
+2. Commit
+
+```bash
+git commit -m "✨ Nueva funcionalidad"
+```
+
+3. Push
+
+```bash
+git push origin feature/nueva-funcionalidad
+```
+
+4. Pull Request 🚀
+
+---
+
+# 👨‍💻 Comunidad containerd
+
+<div align="center">
+
+## CNCF & containerd Community
+
+Proyecto open source impulsado por la comunidad cloud-native y mantenido por contribuidores de todo el mundo 🚀
+
+</div>
+
+---
+
+# 🌟 Apoya el proyecto
+
+⭐ Dale una estrella  
+🍴 Haz fork  
+📢 Comparte el proyecto
+
+---
+
+# 📜 Licencia
+
+Proyecto open source bajo licencia Apache 2.0 orientado al desarrollo cloud-native y administración moderna de contenedores.
+
+---
+
+<div align="center">
+
+### 📦 containerd — runtime moderno para infraestructura cloud-native ⚡
+
+</div>
