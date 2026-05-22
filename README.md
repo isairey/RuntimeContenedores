@@ -219,7 +219,7 @@ Plugin integrado para Kubernetes.
 # 📂 Estructura del proyecto
 
 ```bash
-containerd/
+RuntimeContenedores/
 │
 ├── api/
 ├── client/
@@ -313,7 +313,7 @@ containerd/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/containerd/containerd.git
+git clone https://github.com/isairey/RuntimeContenedores.git
 ```
 
 ---
@@ -321,7 +321,7 @@ git clone https://github.com/containerd/containerd.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd containerd
+cd RuntimeContenedores
 ```
 
 ---
@@ -511,13 +511,13 @@ git push origin feature/nueva-funcionalidad
 
 ---
 
-# 👨‍💻 Comunidad containerd
+# 👨‍💻 Desarrollador
 
 <div align="center">
 
-## CNCF & containerd Community
+## Isai Reyes -FullStack
 
-Proyecto open source impulsado por la comunidad cloud-native y mantenido por contribuidores de todo el mundo 🚀
+Desarrollador open source enfocado en plataformas modernas para gestión de eventos y conferencias 🌍
 
 </div>
 
