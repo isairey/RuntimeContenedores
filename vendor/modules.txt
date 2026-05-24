@@ -210,8 +210,8 @@ github.com/containerd/otelttrpc/internal
 # github.com/containerd/platforms v1.0.0-rc.4
 ## explicit; go 1.24
 github.com/containerd/platforms
-# github.com/containerd/plugin v1.0.0
-## explicit; go 1.20
+# github.com/containerd/plugin v1.1.0
+## explicit; go 1.22
 github.com/containerd/plugin
 github.com/containerd/plugin/registry
 # github.com/containerd/ttrpc v1.2.8
